@@ -1,1 +1,3 @@
-strategy,param_name,signal_date,pair,side,close,ma,rsi,atr,prev_high,prev_low,tp_ref,sl_ref,stop_ref,entry_rule,exit_rule,position_fraction,note
+strategy,param_name,signal_date,pair,side,close,ma,rsi,atr,prev_high,prev_low,tp_ref,sl_ref,stop_ref,entry_rule,exit_rule,position_fraction,note,breakout_days,ma_days,atr_days,atr_mult,max_hold_days
+V800_ATR_TREND,V800_fixed_usdjpy_gbpusd,2026-12-16,GBPUSD=X,SHORT,1.273902,1.336118,,0.008067,1.350238,1.28123,,,1.283582,next open,ATR trailing 1.2 / max hold 20 days,1.0,paper signal only,60,200,14,1.2,20
+V800_ATR_TREND,V800_fixed_usdjpy_gbpusd,2026-12-16,USDJPY=X,LONG,162.220993,159.236955,,0.806575,162.082993,156.095993,,,161.253103,next open,ATR trailing 1.2 / max hold 20 days,1.0,paper signal only,60,200,14,1.2,20
